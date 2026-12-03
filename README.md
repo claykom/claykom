@@ -37,29 +37,11 @@
     </p>
   </div>
 
+  ### GitHub Trophies
+  [![trophy](https://github-trophy-jagratadeb.vercel.app/?username=claykom&theme=onedark)
+
   ### Contributions
   <div>
-    <a href="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution?period=past_1_year&user_id=40035603" target="_blank" style="display: block" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?period=past_1_year&user_id=40035603&image_size=auto&color_scheme=dark" width="721" height="auto">
-        <img alt="Contribution Time Distribution of @wontdisappoint" src="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?period=past_1_year&user_id=40035603&image_size=auto&color_scheme=dark" width="721" height="auto">
-      </picture>
-    </a>
-  </div>
-
-  ### GitHub Trophies
-  <div>
-   <img src="https://github-profile-trophy.vercel.app/?username=madushadhanushka&theme=juicyfresh&no-bg=true" />
-  </div>
-
-  
-  ### GithHub Dashboard
-  <div>
-    <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=40035603" target="_blank" style="display: block" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=40035603&image_size=auto&color_scheme=dark" width="771" height="auto">
-        <img alt="Dashboard stats of @wontdisappoint" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=40035603&image_size=auto&color_scheme=dark" width="771" height="auto">
-      </picture>
-    </a>
+    <img width="811" height="1522" alt="image" src="https://github.com/user-attachments/assets/75f9132d-79cc-4215-8904-d0b815bb8f8d" />
   </div>
 </div>
