@@ -39,9 +39,4 @@
 
   ### GitHub Trophies
   [![trophy](https://github-trophy-jagratadeb.vercel.app/?username=claykom&theme=onedark)
-
-  ### Contributions
-  <div>
-    <img width="811" height="1522" alt="image" src="https://github.com/user-attachments/assets/75f9132d-79cc-4215-8904-d0b815bb8f8d" />
-  </div>
 </div>
